@@ -1,0 +1,27 @@
+{
+  "name": "04-fabio-capucho-advocacia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5175 --strictPort",
+    "test": "node scripts/test.mjs",
+    "slides": "node scripts/slides.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/bodoni-moda": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/libre-baskerville": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "lucide-static": "^1.94.0",
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.66.1",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.4"
+  }
+}

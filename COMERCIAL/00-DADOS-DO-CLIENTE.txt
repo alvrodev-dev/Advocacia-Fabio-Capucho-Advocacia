@@ -1,0 +1,41 @@
+Nome: Fábio Capucho Advogado
+Responsável: Fábio Capucho (referência do projeto)
+Segmento: Advocacia
+Especialidade: A confirmar. Civil, Administrativo, Imobiliário e Tributário são referências para revisão.
+Cidade: Cachoeira Paulista – SP
+Endereço de referência: Rua Sete de Setembro, 399, Centro, CEP 12630-000
+Telefone: (12) 99209-1366
+Link direto do WhatsApp: https://wa.me/5512992091366
+Site existente: Não confirmado
+Instagram: Não confirmado
+Valor do projeto: R$ 800,00
+Pagamento: R$ 400,00 na contratação e R$ 400,00 na entrega
+Manutenção mensal: R$ 80,00 (opcional)
+Prazo estimado: 7 dias úteis após receber os materiais necessários
+Identidade visual: Monograma FC, preto carbono, grafite e prata. Arquitetura em preto e branco.
+Diferenciais do projeto: Seleção de áreas com imagem e descrição no computador, seções expansíveis no celular e três páginas de artigos.
+Caminho da apresentação sem preços:
+C:\xampp\htdocs\empresas\04-fabio-capucho-advocacia\apresentacao\Apresentacao_Fabio_Capucho.pdf
+C:\xampp\htdocs\empresas\04-fabio-capucho-advocacia\apresentacao\Apresentacao_Fabio_Capucho.pptx
+Caminho da proposta com preços:
+C:\xampp\htdocs\empresas\04-fabio-capucho-advocacia\apresentacao\Proposta_Comercial_Fabio_Capucho.pdf
+C:\xampp\htdocs\empresas\04-fabio-capucho-advocacia\apresentacao\Proposta_Comercial_Fabio_Capucho.pptx
+
+STATUS DA NEGOCIAÇÃO
+
+[x] MVP desenvolvido
+[x] MVP revisado
+[ ] Primeiro contato realizado
+[ ] Cliente respondeu
+[ ] Apresentação enviada
+[ ] Orçamento enviado
+[ ] Em negociação
+[ ] Contrato fechado
+[ ] Sem interesse
+
+Data do primeiro contato:
+Data do próximo contato:
+Observações: Demonstração não oficial. Revisão interna, sem aprovação do escritório. WhatsApp e formulário simulados. Validar dados, registro, conteúdos e imagens antes de publicar.
+Origem: config.js, index.html, README.md e materiais comerciais locais. Número informado para prospecção. Confirmar o destinatário antes de compartilhar arquivos.
+Proponente: Álvaro José, Desenvolvedor de Sistemas, Vale do Paraíba – SP.
+Retomada: após três dias úteis sem resposta, somente se não houver recusa ou pedido para cessar o contato.
